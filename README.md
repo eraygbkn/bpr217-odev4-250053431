@@ -1,4 +1,4 @@
-# BPR 217 Ödev 4 - Enum, Generic Yapılar ve Koleksiyonlar
+# BPR 217 Ödev 4 – Enum, Generic Yapılar ve Koleksiyonlar
 
 - Ders Kodu: BPR 217
 - Ders Adı: Nesne Yönelimli Programlama
@@ -11,6 +11,6 @@
 - Program: Bilgisayar Programcılığı
 - GitHub Kullanıcı Adı: eraygbkn
 - GitHub Repo Linki: https://github.com/eraygbkn/bpr217-odev4-250053431
-- Açıklama: Bu ödev, enum, generic yapılar ve koleksiyonlar konularını kapsayan bir uygulamayı içermektedir. 
-- Ödev kapsamında, belirli bir senaryo için enum tipleri, generic sınıflar ve koleksiyonlar kullanılarak bir çözüm geliştirilmiştir.
-- /src/main.java dosyasını çalıştırarak uygulamanın çıktısını görebilirsiniz.
+
+IntelliJ IDEA'da projeyi açın ve src/Main.java dosyasını çalıştırın.
+Terminalden projeyi çalıştırmak için src klasörü altındaki Java dosyalarını derleyip Main sınıfını çalıştırabilirsiniz.

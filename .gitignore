@@ -3,9 +3,10 @@
 *.jar
 *.war
 *.ear
+out/
 
 # IntelliJ IDEA
 .idea/workspace.xml
 .idea/tasks.xml
-out/
+.DS_Store
 
